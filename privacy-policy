@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – Neon Rush: Traffic Bike Racing</title>
+<style>
+  body{margin:0;background:#f5f6fa;color:#1b1f2a;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  main{max-width:780px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-sizing:border-box}
+  h1{font-size:28px;line-height:1.25;margin:0 0 4px}
+  h2{font-size:20px;margin:30px 0 8px;padding-top:6px;border-top:1px solid #e6e8ef}
+  p,li{margin:8px 0}
+  ul{padding-left:22px}
+  .meta{color:#5a6275;font-size:14px;margin-bottom:18px}
+  .box{background:#eef3ff;border-left:4px solid #3b6cff;padding:10px 14px;border-radius:6px;margin:16px 0}
+  a{color:#1f5bff}
+  table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+  th,td{border:1px solid #dfe3ee;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f2f4fa}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<div class="meta">App: <b>Neon Rush: Traffic Bike Racing</b> (Android) &nbsp;·&nbsp; Developer: <b>Prakash</b><br>Effective date: 9 December 2026 &nbsp;·&nbsp; Last updated: 9 December 2026</div>
+
+<div class="box"><b>In short:</b> the game has no accounts and no servers of ours. Your game progress stays on your phone. The only service that receives data is Google AdMob, which shows the optional rewarded ads. We do not sell your data.</div>
+
+<h2>1. Who we are</h2>
+<p>This policy applies to the Android game <b>Neon Rush: Traffic Bike Racing</b> (the "App"), published by the developer <b>Prakash</b> ("we", "us", "our").</p>
+<p>Contact for any privacy question: <a href="mailto:prakashapp.support@gmail.com">prakashapp.support@gmail.com</a></p>
+
+<h2>2. Information we collect ourselves</h2>
+<p>We do <b>not</b> collect personal information. The App has no sign-in, and we do not ask for or receive your name, email address, phone number, address, contacts, photos, files, microphone, camera or precise location. We do not run a server that stores data about you.</p>
+<p><b>Game data stored on your device only.</b> To let you continue playing, the App saves on your phone: your coins and special coins, level and experience, unlocked vehicles and sceneries, upgrades, best scores, achievements, daily reward progress, sound settings, and the time of your last rewarded ad (for the ad waiting time). This data is stored locally in the App's storage, is never sent to us, and is deleted when you uninstall the App or clear its storage in Android settings.</p>
+<p><b>Sound.</b> Music and sound effects are created inside the App and played through your speaker. The App never records audio.</p>
+
+<h2>3. Advertising – Google AdMob</h2>
+<p>The App is free and shows <b>rewarded video ads</b> through <b>Google AdMob</b> (Google LLC / Google Ireland Limited). You choose whether to watch an ad (for example, to get special coins or to continue a run). We do not show ads without your action in the game's reward buttons.</p>
+<p>When the App starts and when an ad is requested or shown, the Google Mobile Ads SDK in the App automatically collects and shares with Google the following data, for advertising, analytics and fraud prevention:</p>
+<table>
+<tr><th>Data</th><th>Details</th></tr>
+<tr><td>IP address</td><td>Used by Google to deliver ads and may be used to estimate your general (approximate) location. We do not receive it.</td></tr>
+<tr><td>Device and other identifiers</td><td>For example the Android advertising ID (you can reset or delete it – see section 5) and other device or app identifiers used to measure and limit ads.</td></tr>
+<tr><td>App interactions</td><td>For example app launches, taps on ads and video views.</td></tr>
+<tr><td>Diagnostics</td><td>Crash logs, performance and technical information about the ad SDK and your device (such as device model and Android version).</td></tr>
+</table>
+<p>This data is processed by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. More information on how Google uses data from apps that use its ad services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>. Data sent to ad services is encrypted in transit.</p>
+<p>Because the App is installed from Google Play, Google Play and Google Play services may also process information about your device and installation under Google's own privacy policy. We do not control that processing.</p>
+
+<h2>4. Permissions the App uses</h2>
+<ul>
+<li><b>Internet and network state</b> – to load and show ads and to check whether you are online before offering an ad.</li>
+<li><b>Advertising ID</b> (<code>com.google.android.gms.permission.AD_ID</code>) – so that Google AdMob can show and measure ads. You can turn this off (section 5).</li>
+</ul>
+<p>The App does not use location, camera, microphone, contacts, storage, phone or SMS permissions.</p>
+
+<h2>5. Your choices about ads</h2>
+<ul>
+<li><b>Advertising ID:</b> on your phone open <i>Settings → Privacy → Ads</i> (on some phones <i>Settings → Google → Ads</i>) to delete your advertising ID or opt out of ads personalization. Ads can then still be shown, but they are not personalized with this ID.</li>
+<li><b>Google ad settings:</b> manage personalized ads at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
+<li><b>EEA, UK and Switzerland:</b> where the law requires your consent for ads that use device identifiers or personalization, you are asked through a Google-certified consent message before such ads are served. If you do not consent, only limited, non-personalized ads may be shown.</li>
+<li><b>Don't want ads at all?</b> Rewarded ads are optional. Simply do not tap the "Watch ad" buttons; the game can be played without them.</li>
+</ul>
+
+<h2>6. Sharing the App</h2>
+<p>The Share button opens the standard Android share menu. The App only prepares a short text (for example "I reached level 12 in NEON RUSH with a best score of 5,118!") and a link to the App's store page. This text goes only to the app that <i>you</i> choose in the share menu. We do not receive it.</p>
+
+<h2>7. How we share information</h2>
+<p>We do not sell your personal information and we do not share it with anyone except the data that Google AdMob collects automatically as described in section 3. We may disclose information if the law requires it, but since we hold no personal data about you, there is normally nothing to disclose.</p>
+
+<h2>8. Children</h2>
+<p>The App is intended for a general audience aged <b>13 and over</b> and is not directed to children under 13. We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has provided information through the App, please contact us at <a href="mailto:prakashapp.support@gmail.com">prakashapp.support@gmail.com</a> and we will help.</p>
+
+<h2>9. Data retention and deletion</h2>
+<p>We keep no user data on our side. Your game data lives only on your device: you can delete it at any time by clearing the App's storage (<i>Settings → Apps → Neon Rush → Storage → Clear data</i>) or by uninstalling the App. The App has no accounts, so there is no account to delete. Data collected by Google AdMob is kept by Google according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>; you can manage or delete it through your Google account's <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">Data &amp; privacy</a> settings.</p>
+
+<h2>10. Security</h2>
+<p>Game data stays on your device inside the App's private storage. Data sent to Google's ad services is encrypted in transit. No method of electronic storage or transmission is 100% secure, but because we collect no personal data, the risk is small.</p>
+
+<h2>11. Your rights</h2>
+<p><b>EEA, UK and Switzerland (GDPR):</b> you have the right to access, correct, delete, restrict or object to the processing of your personal data, to data portability, to withdraw consent at any time, and to complain to your local data protection authority. Google acts as the controller of the ad data it collects; to use these rights for that data please use Google's tools linked above. For anything related to the App, write to us.</p>
+<p><b>California and other US states:</b> we do not sell personal information for money. Ad technology provided by Google may be treated as a "sale" or "sharing" for cross-context behavioral advertising under some state laws. You can opt out by deleting your advertising ID or turning off ads personalization as described in section 5. You will not be treated differently for exercising your rights.</p>
+<p><b>India:</b> we process only the limited ad-related data described above, based on your consent, and you can withdraw it at any time by the steps in section 5.</p>
+
+<h2>12. International transfers</h2>
+<p>Google may process ad data in the United States and other countries where it operates. Such transfers are handled by Google under its own safeguards.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>If we change how the App handles data, we will update this page and the "Last updated" date. For material changes we will also update the information in the Google Play listing. Please check this page from time to time.</p>
+
+<h2>14. Contact us</h2>
+<p>Developer: <b>Prakash</b><br>Email: <a href="mailto:prakashapp.support@gmail.com">prakashapp.support@gmail.com</a></p>
+
+</main>
+</body>
+</html>
